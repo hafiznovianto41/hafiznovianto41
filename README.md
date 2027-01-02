@@ -1,6 +1,6 @@
-### I'm hafiznovianto41 — nice to meet you 👋
+### I'm Hafiz Novianto — nice to meet you 👋
 
-Data, APIs, and the glue that holds them together — shipping tiny improvements. Based in Surabaya.
+Data, APIs, and the glue that holds them together — shipping tiny improvements. Based in Surabaya, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Data, APIs, and the glue that holds them together — shipping tiny improvements
         <li>🤔 Thinking about developer tooling and automation</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Dart-4ade80?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/Flutter-4ade80?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Riverpod-4ade80?style=for-the-badge&logoColor=white" alt="Riverpod" />
-        <img src="https://img.shields.io/badge/Drift-4ade80?style=for-the-badge&logoColor=white" alt="Drift" />
+        <img src="https://img.shields.io/badge/ClickHouse-6198dd?style=for-the-badge&logo=clickhouse&logoColor=white" alt="ClickHouse" />
+        <img src="https://img.shields.io/badge/Kafka-6198dd?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+        <img src="https://img.shields.io/badge/Vector-6198dd?style=for-the-badge&logoColor=white" alt="Vector" />
+        <img src="https://img.shields.io/badge/dbt-6198dd?style=for-the-badge&logoColor=white" alt="dbt" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Data, APIs, and the glue that holds them together — shipping tiny improvements
 
 **Currently**
 
-- 🧑‍💻 pairing on a small fix
-- 📚 rereading the parts I skipped
-- 🍜 noodles as a reward
+- 🐛 chasing a bug that only shows up on Fridays
+- 🧹 deleting more than I add
+- 🐳 keeping containers small
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/hafiznovianto41?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/hafiznovianto41"><img src="https://img.shields.io/badge/GitHub-@hafiznovianto41-4ade80?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/hafiznovianto41"><img src="https://img.shields.io/badge/GitHub-@hafiznovianto41-6198dd?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for stopping by — most of this is scratch work, use it well.</sub>
